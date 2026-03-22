@@ -1,0 +1,23 @@
+[build]
+  base      = "."
+  command   = "pnpm install && pnpm --filter @workspace/ai-video-studio run build"
+  publish   = "artifacts/ai-video-studio/dist/public"
+
+[build.environment]
+  NODE_VERSION = "20"
+  BASE_PATH    = "/"
+  NODE_ENV     = "production"
+
+# SPA fallback — all unmatched routes serve index.html
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200
+
+# Optional: proxy /api/* to your backend when BACKEND_URL is set in Netlify env vars
+# Uncomment and set BACKEND_URL in Netlify dashboard → Site settings → Environment variables
+# [[redirects]]
+#   from   = "/api/*"
+#   to     = ":BACKEND_URL/api/:splat"
+#   status = 200
+#   force  = true

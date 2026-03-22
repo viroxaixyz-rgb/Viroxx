@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For cinematic page transitions, smooth progress bars, and high-end micro-interactions"
+  "clsx": "Standard utility for conditional Tailwind classes"
+  "tailwind-merge": "Standard utility for merging Tailwind classes safely"
+  "lucide-react": "Beautiful consistent icon set"
+  "date-fns": "For formatting video creation dates in the UI"
+
+images:
+  - path: "artifacts/ai-video-studio/public/images/hero-bg.png"
+    description: "Dark, cinematic abstract background with deep blacks and glowing neon purple and cyan light leaks, highly professional, 8k resolution"
+    aspect_ratio: "16:9"
+  - path: "artifacts/ai-video-studio/public/images/logo.png"
+    description: "Minimalist modern geometric play button logo icon glowing cyan and purple on a dark transparent background"
+    aspect_ratio: "1:1"
+
+notes:
+  - "Assuming Replit Auth web hook @workspace/replit-auth-web provides { user, isLoading, isAuthenticated, login, logout }"
+  - "React Query v5 hooks from @workspace/api-client-react expect { data: BodyType } for mutations"

@@ -1,0 +1,148 @@
+Build a full-stack web application called "AI Video Studio" that allows users to generate AI-powered videos (Shorts and Long-form content) automatically.
+
+## 🎯 CORE FEATURES
+
+1. User Authentication
+
+* Email/password login & signup
+* JWT-based authentication
+* User dashboard to manage generated videos
+
+2. AI Script Generation
+
+* Input: topic or idea
+* Use OpenAI API to generate:
+
+  * Short video script (30–60 sec)
+  * Long video script (2–10 min)
+* Add tone options: motivational, storytelling, educational, funny
+
+3. AI Voice Generation (ElevenLabs-like)
+
+* Integrate text-to-speech API (ElevenLabs or similar)
+* Multiple voice options (male/female, emotions)
+* Generate realistic voiceovers from script
+
+4. Video Generation Engine
+
+* Convert script into scenes
+* Fetch stock videos/images (Pexels API or similar)
+* Combine clips using FFmpeg
+* Sync voiceover with clips
+
+5. Subtitles Generator
+
+* Auto-generate subtitles from script
+* Style like Instagram reels (bold, animated words)
+* Burn subtitles into video using FFmpeg
+
+6. Background Music
+
+* Add royalty-free music (from API or local library)
+* Adjust volume automatically under voice
+
+7. Shorts + Long Video Mode
+
+* Shorts: vertical (9:16), <60 sec
+* Long: horizontal (16:9), up to 10 min
+
+8. Export & Download
+
+* Render final video
+* Allow user to download
+* Store video in cloud (AWS S3 or similar)
+
+---
+
+## 🧩 TECH STACK
+
+Frontend:
+
+* React.js with Tailwind CSS
+* Clean modern UI (dark theme)
+* Pages:
+
+  * Landing page
+  * Dashboard
+  * Create Video page
+  * My Videos page
+
+Backend:
+
+* Node.js + Express
+* REST API
+
+Database:
+
+* MongoDB
+
+---
+
+## 🔌 API INTEGRATIONS
+
+* OpenAI API → script + captions
+* ElevenLabs API → voice generation
+* Pexels API → stock videos/images
+* FFmpeg → video processing
+
+---
+
+## 🎨 UI REQUIREMENTS
+
+* Minimal, modern UI (like Canva + CapCut mix)
+* Drag & drop feel
+* Preview before generating
+* Progress loader while rendering video
+
+---
+
+## 💸 MONETIZATION FEATURES
+
+* Free plan: 2 videos/day (watermark)
+* Paid plan:
+
+  * No watermark
+  * HD export
+  * Faster rendering
+
+Add Stripe payment integration.
+
+---
+
+## ⚡ EXTRA FEATURES (IMPORTANT)
+
+* Hinglish script option
+* Viral hook generator (first 3 seconds powerful line)
+* Subtitle styles (highlight words like reels)
+* Save past projects
+* Video templates (motivational, facts, stories)
+
+---
+
+## 📁 PROJECT STRUCTURE
+
+/frontend
+/backend
+/routes
+/controllers
+/services (AI, video, audio)
+/utils (FFmpeg helpers)
+
+---
+
+## 🚀 DEPLOYMENT
+
+* Deploy backend on Replit
+* Use environment variables for API keys
+* Optimize for performance
+
+---
+
+## 🎯 FINAL GOAL
+
+User enters an idea → clicks generate →
+App creates script → voice → video → subtitles → music → final export 🎬
+
+Everything should work end-to-end.
+
+Also ensure code is clean, modular, and scalable.

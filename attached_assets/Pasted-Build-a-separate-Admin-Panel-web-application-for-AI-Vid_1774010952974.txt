@@ -1,0 +1,240 @@
+Build a separate Admin Panel web application for "AI Video Studio" with full control and monitoring features.
+
+---
+
+## 🧱 OVERVIEW
+
+This is a secure admin-only dashboard where the app owner can monitor:
+
+* Users
+* Video generation activity
+* Subscriptions & payments
+* API usage
+* System status
+
+Admin panel must be connected to the existing backend (same database).
+
+---
+
+## 🔐 ADMIN AUTHENTICATION
+
+* Separate admin login system
+* Only allow specific emails (whitelist)
+* Use JWT authentication
+* Middleware to protect all admin routes
+
+Optional:
+
+* Add role-based access (admin, superadmin)
+
+---
+
+## 🗄️ DATABASE ACCESS
+
+Use existing tables:
+
+* users
+* videos
+* subscriptions
+
+Add new table:
+
+admin_logs:
+
+* id
+* action
+* admin_id
+* timestamp
+
+---
+
+## 📊 DASHBOARD (HOME PAGE)
+
+Show key metrics:
+
+* Total Users
+* Active Users (last 24h)
+* Total Videos Generated
+* Total Revenue
+* Active Subscriptions
+* API Usage Stats (Gemini, ElevenLabs)
+
+Add charts:
+
+* Daily signups
+* Revenue graph
+* Video generation trend
+
+---
+
+## 👥 USER MANAGEMENT
+
+Page: /admin/users
+
+Features:
+
+* List all users
+* Search by email
+* View user details:
+
+  * signup date
+  * videos created
+  * subscription plan
+* Ban / Unban user
+* Delete user
+
+---
+
+## 🎬 VIDEO MANAGEMENT
+
+Page: /admin/videos
+
+Features:
+
+* View all generated videos
+* Filter by:
+
+  * user
+  * date
+  * status
+* Delete videos
+* View video details (script, duration, status)
+
+---
+
+## 💳 SUBSCRIPTION & PAYMENTS
+
+Page: /admin/subscriptions
+
+Features:
+
+* List all subscriptions
+* Show:
+
+  * user
+  * plan (free/pro)
+  * payment status
+  * start/end date
+* Total revenue summary
+* Stripe integration status
+
+---
+
+## 🔑 API MANAGEMENT
+
+Page: /admin/api-keys
+
+Features:
+
+* Show current API keys status:
+
+  * Gemini API
+  * ElevenLabs API
+  * Pexels API
+
+* Show usage:
+
+  * Requests per day
+  * Errors
+
+* Option to:
+
+  * Update API keys from admin panel (store securely in env or DB)
+  * Enable/Disable specific API
+
+---
+
+## 📈 ANALYTICS
+
+Page: /admin/analytics
+
+* Graphs:
+
+  * Daily active users
+  * Video generation count
+  * Revenue growth
+* Top users (most active)
+* Most used templates
+
+---
+
+## ⚙️ SETTINGS
+
+Page: /admin/settings
+
+* Change:
+
+  * Free plan limits (videos/day)
+  * Watermark toggle
+  * Pricing plans
+* Toggle features:
+
+  * Enable/disable video generation
+  * Maintenance mode
+
+---
+
+## 🧾 ADMIN LOGS
+
+Page: /admin/logs
+
+* Track:
+
+  * Admin actions
+  * User bans
+  * API changes
+* Sort by date
+
+---
+
+## 🎨 UI DESIGN
+
+* Dark theme (match main app)
+
+* Sidebar layout:
+
+  * Dashboard
+  * Users
+  * Videos
+  * Subscriptions
+  * Analytics
+  * API Keys
+  * Settings
+  * Logs
+
+* Clean SaaS design (minimal, no gradients)
+
+* Tables + charts UI
+
+---
+
+## ⚙️ TECH STACK
+
+Frontend:
+
+* React + Tailwind
+
+Backend:
+
+* Node.js + Express (extend existing API)
+
+Charts:
+
+* Recharts or Chart.js
+
+---
+
+## 🔐 SECURITY
+
+* Protect all admin routes
+* Validate admin role
+* Never expose API keys publicly
+* Encrypt sensitive data
+
+---
+
+## 🚀 FINAL GOAL
+
+Admin logs in → sees full system overview → manages users, payments, videos, APIs → controls entire app from one place.
+
+Everything should work end-to-end with real data.

@@ -1,0 +1,173 @@
+Redesign the entire frontend UI of the AI Creative Studio to a premium, modern, highly engaging SaaS interface inspired by tools like Runway, Vercel, and Linear.
+
+---
+
+## 🎯 GOAL
+
+Create a visually stunning, fast, minimal, and highly interactive UI that makes users feel like they are using a cutting-edge AI product.
+
+The UI should prioritize:
+
+* Simplicity
+* Speed
+* Visual hierarchy
+* Smooth animations
+* Creator-focused workflow
+
+---
+
+## 🎨 DESIGN SYSTEM
+
+Theme:
+
+* Dark mode only
+* Background: near-black (hsl(0 0% 4%))
+* Cards: slightly lighter (hsl(0 0% 8%))
+* Borders: subtle (hsl(0 0% 12%))
+
+Accent:
+
+* Primary: white / off-white
+* Secondary accents: purple + blue glow (very subtle)
+
+Typography:
+
+* Use Inter or Geist
+* Large bold headings
+* Clean readable body text
+
+---
+
+## 🧱 LAYOUT
+
+1. Sidebar (fixed left, 240px)
+
+* Logo at top
+* Collapsible categories:
+
+  * Video Generation
+  * Image Generation
+  * Music Generation
+  * Chat
+* Each tool clickable
+* Active item highlight
+* Hover glow effect
+
+2. Main Content Area
+
+* Full-width responsive
+* Smooth transitions between pages
+
+---
+
+## 🧩 COMPONENTS
+
+### 🔹 Cards
+
+* Rounded corners (16px+)
+* Soft shadow
+* Subtle hover scale (1.02)
+* Glow on hover
+
+---
+
+### 🔹 Buttons
+
+* Primary: solid white
+* Secondary: outlined
+* Hover: slight scale + glow
+* Add loading spinner
+
+---
+
+### 🔹 Inputs
+
+* Large, clean, minimal
+* Focus ring glow
+* Smooth typing experience
+
+---
+
+## 🎬 CREATE TOOL PAGES (IMPORTANT)
+
+Each tool page should feel like a **pro editor**, not a form.
+
+### Example: Text to Video
+
+Layout:
+
+* Left: large prompt input (focus area)
+* Right: settings panel (style, voice, format)
+* Bottom: generate button + progress bar
+
+---
+
+## ✨ ANIMATIONS (VERY IMPORTANT)
+
+Add:
+
+* Page transitions (fade + slide)
+* Button hover animations
+* Card hover effects
+* Loading skeletons
+* Progress animation for generation
+* Smooth sidebar expand/collapse
+
+Use Framer Motion for animations.
+
+---
+
+## 🎥 MEDIA EXPERIENCE
+
+* Video preview modal with controls
+* Image preview with zoom
+* Drag & drop upload areas
+* Real-time feedback during generation
+
+---
+
+## 🧠 UX IMPROVEMENTS
+
+* Show progress steps:
+  Script → Voice → Clips → Rendering
+* Show helpful messages if API missing
+* Show empty states (not blank screens)
+
+---
+
+## 🔥 LANDING PAGE
+
+* Hero section:
+  Big bold headline:
+  “Create videos, images & content using AI — in seconds”
+
+* Subheading:
+  “All-in-one AI creative studio”
+
+* Showcase:
+  Grid of generated content previews
+
+* CTA:
+  “Start Creating”
+
+---
+
+## ⚡ PERFORMANCE
+
+* Lazy load heavy components
+* Optimize rendering
+* Avoid unnecessary re-renders
+
+---
+
+## 🎯 FINAL RESULT
+
+The app should look:
+
+* Premium
+* Minimal
+* Fast
+* Addictive to use
+
+Users should feel:
+“This is better than most AI tools online.”
